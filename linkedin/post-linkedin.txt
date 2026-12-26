@@ -2,6 +2,8 @@
 
 C'est ORBITAL SHIELD, notre plateforme Space DataOps & Cybersecurity Monitoring, réalisée en module Ingénierie des Pipelines et DataOps.
 
+🏆 Bonne nouvelle : ORBITAL SHIELD a obtenu le meilleur projet du module.
+
 Ce que fait la plateforme :
 • Streaming avec Apache Kafka : télémétrie, commandes et audit dans 3 topics, 3 consumer groups indépendants.
 • Batch avec Apache Airflow : 4 DAGs (météo NOAA, référentiel, monitoring, backfill) et une architecture Medallion Bronze / Silver / Gold.
@@ -26,8 +28,8 @@ Ce que nous avons corrigé :
 
 Ce que j'en retiens : la sécurité ne s'ajoute pas à la fin d'un projet data. Elle se conçoit dès le départ : dans la CI, les images Docker, les en-têtes HTTP et les tests.
 
-Merci à notre encadrant, le Professeur Jamal EL ABDELKHALKI, pour cette belle initiative créative, sa confiance et ses conseils. Merci beaucoup à l'équipe 1 — Salsabil, Abdelmonime et Ahmed : on a énormément appris et profité de leurs retours. Et merci à ma coéquipière Sara pour ce beau travail d'équipe. 🙏
+Merci à notre encadrant, le Professeur Jamal EL ABDELKHALKI, pour cette belle initiative créative, sa confiance et ses conseils. Merci à l'équipe 1 — Salsabil, Abdelmonime et Ahmed : on a beaucoup appris à vos côtés. Et merci à ma coéquipière Sara pour ce beau travail d'équipe. 🙏
 
-Une question sur l'architecture ou sur la partie sécurité ? Je réponds avec plaisir en commentaire. 👇
+Une question sur l'architecture ou la sécurité ? Je réponds avec plaisir en commentaire. 👇
 
 #DataOps #Cybersécurité #DevSecOps #DataEngineering #Kafka #Airflow #Docker #GitHubActions
