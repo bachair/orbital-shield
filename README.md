@@ -5,6 +5,8 @@ Plateforme de surveillance d'une constellation de satellites en 3D, avec un pipe
 Projet réalisé en module **Ingénierie des Pipelines et DataOps** — Université Abdelmalek Essaâdi / EST Tétouan.
 Encadrant : **Pr. Jamal EL ABDELKHALKI**.
 
+🏆 **Meilleur projet du module** Ingénierie des Pipelines et DataOps.
+
 📣 Post LinkedIn de présentation : https://www.linkedin.com/feed/update/urn:li:share:7542388065802162176/
 
 ## Ce que fait la plateforme
@@ -41,6 +43,7 @@ Résultats : **16/16 vérifications dynamiques PASS**, 0 fuite de secret, 21 tes
 
 - `linkedin/post-linkedin.txt` — post de présentation du projet sur LinkedIn
 - `linkedin/commentaire.txt` — premier commentaire (démarche sécurité en 4 étapes)
+- `linkedin/commentaire-meilleur-projet.txt` — deuxième commentaire publié (meilleur projet + lien du dépôt)
 - `docs/INSTRUCTIONS-EQUIPE1.md` — application des correctifs (bloc 1 et bloc 2)
 - `README.md` — ce fichier
 
