@@ -7,8 +7,6 @@ Encadrant : **Pr. Jamal EL ABDELKHALKI**.
 
 🏆 **Meilleur projet du module** Ingénierie des Pipelines et DataOps.
 
-📣 Post LinkedIn de présentation : https://www.linkedin.com/feed/update/urn:li:share:7542388065802162176/
-
 ## Ce que fait la plateforme
 
 - **Streaming** Apache Kafka : télémétrie, commandes et audit dans 3 topics, 3 consumer groups indépendants.
@@ -41,15 +39,14 @@ Résultats : **16/16 vérifications dynamiques PASS**, 0 fuite de secret, 21 tes
 
 ## Contenu du dépôt
 
-- `linkedin/post-linkedin.txt` — post de présentation du projet sur LinkedIn
+- `linkedin/post-linkedin.txt` — post de présentation du projet sur LinkedIn (texte à jour avec la mention « meilleur projet »)
 - `linkedin/commentaire.txt` — premier commentaire (démarche sécurité en 4 étapes)
-- `linkedin/commentaire-meilleur-projet.txt` — deuxième commentaire publié (meilleur projet + lien du dépôt)
 - `docs/INSTRUCTIONS-EQUIPE1.md` — application des correctifs (bloc 1 et bloc 2)
 - `README.md` — ce fichier
 
 ## Liens
 
-- Post LinkedIn : https://www.linkedin.com/feed/update/urn:li:share:7542388065802162176/
+- Post LinkedIn : à republier avec les photos (lien à venir)
 - Dépôt du code : `x-moneim/orbital_shield` (privé)
 
 ## Remerciements
