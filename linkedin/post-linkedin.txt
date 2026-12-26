@@ -1,0 +1,33 @@
+🛰️ Et si on pouvait surveiller une constellation de satellites comme on surveille un pipeline de données ?
+
+C'est ORBITAL SHIELD, notre plateforme Space DataOps & Cybersecurity Monitoring, réalisée en module Ingénierie des Pipelines et DataOps.
+
+Ce que fait la plateforme :
+• Streaming avec Apache Kafka : télémétrie, commandes et audit dans 3 topics, 3 consumer groups indépendants.
+• Batch avec Apache Airflow : 4 DAGs (météo NOAA, référentiel, monitoring, backfill) et une architecture Medallion Bronze / Silver / Gold.
+• Qualité des données : Data Contracts, Quarantine, idempotence, UPSERT et détection des mesures manquantes.
+• Détection d'incidents sans ML : panne technique, cyber suspecté, tempête solaire (données NOAA réelles), perte de connexion, panne de pipeline.
+• Une application Mission Control en React / Three.js + FastAPI : la Terre et 5 satellites en 3D, la flotte en direct.
+• Un DataOps Center qui surveille les pipelines, la qualité, le streaming (lag Kafka, fraîcheur < 3 s) et l'infrastructure.
+
+Parce qu'une plateforme de données n'est fiable que si elle est sécurisée, j'ai pris en charge la partie cybersécurité.
+
+🔎 Un audit sur 16 contrôles (S1 à S16) : secrets, CI/CD, dépendances Python et Node, Dockerfiles, ports exposés, utilisateurs des conteneurs, en-têtes HTTP, sessions, RBAC PostgreSQL, injection SQL, WebSocket, sauvegardes.
+🛠️ 8 outils pour des preuves vérifiables : gitleaks, zizmor, actionlint, pip-audit, npm audit, hadolint, trivy et pytest (21 tests).
+
+Ce que nous avons corrigé :
+✅ Une clé d'exemple trouvée dans l'historique Git par gitleaks → allowlist ciblée, 0 fuite sur les 41 commits rejoués.
+✅ Des conteneurs qui ne tournent plus en root : backend uid 10001, frontend uid 1000, no-new-privileges, read_only, cap_drop ALL.
+✅ 6 en-têtes de sécurité côté backend et 4 côté frontend (CSP, HSTS, X-Frame-Options…).
+✅ Une limite de débit : après 10 échecs de connexion → 429 avec Retry-After.
+✅ Un job security dans GitHub Actions : gitleaks, pip-audit, npm audit, hadolint et trivy à chaque push.
+
+📊 Bilan : 16/16 vérifications dynamiques PASS, 0 fuite de secret, 21 tests verts. Les deux écarts restants (Kafka sans ACL, PostgreSQL sans SSL) sont documentés et acceptés pour un MVP local, avec un plan pour la production.
+
+Ce que j'en retiens : la sécurité ne s'ajoute pas à la fin d'un projet data. Elle se conçoit dès le départ : dans la CI, les images Docker, les en-têtes HTTP et les tests.
+
+Merci à notre encadrant, le Professeur Jamal EL ABDELKHALKI, pour cette belle initiative créative, sa confiance et ses conseils. Merci beaucoup à l'équipe 1 — Salsabil, Abdelmonime et Ahmed : on a énormément appris et profité de leurs retours. Et merci à ma coéquipière Sara pour ce beau travail d'équipe. 🙏
+
+Une question sur l'architecture ou sur la partie sécurité ? Je réponds avec plaisir en commentaire. 👇
+
+#DataOps #Cybersécurité #DevSecOps #DataEngineering #Kafka #Airflow #Docker #GitHubActions
