@@ -1,0 +1,11 @@
+🔗 Capture de l'application : la page Mission Overview, la Terre et les 5 satellites SAT-001 à SAT-005 en 3D.
+
+Côté sécurité, la démarche en 4 étapes :
+1️⃣ Audit statique : 16 contrôles, 8 outils, une preuve pour chaque constat.
+2️⃣ Correction en 2 lots : durcissement local (conteneurs non-root, en-têtes HTTP, limite de débit, gitleaks, .dockerignore — 11 fichiers), puis CI et dépendances (job security, dépendances épinglées, images par digest — 13 fichiers).
+3️⃣ Validation dynamique : session, CSRF, rôles, limite de débit, en-têtes, utilisateurs non-root → 16/16 PASS.
+4️⃣ Un job security dans la CI pour éviter toute régression (validé localement, à lancer sur le dépôt).
+
+Les 2 points encore ouverts (Kafka sans ACL, PostgreSQL sans SSL) sont documentés pour la mise en production.
+
+Si vous avez déjà sécurisé une plateforme data de bout en bout, vos retours m'intéressent. 🙏
